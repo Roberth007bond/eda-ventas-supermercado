@@ -30,3 +30,19 @@ patrones de ventas, comportamiento de clientes y oportunidades de mejora.
 ![Calificaciones](graficas/calificaciones.png)
 
 ## Estructura del proyecto
+proyecto_1_ventas/
+├── datos/
+│   ├── supermarket_sales.csv
+│   └── ventas_limpio.csv
+├── graficas/
+│   ├── ventas_por_producto.png
+│   ├── tendencia_mensual.png
+│   ├── metodos_pago.png
+│   ├── heatmap_horas.png
+│   └── calificaciones.png
+├── analisis.ipynb
+└── README.md
+
+## Autor
+**Robert ALexis Robles** — Estudiante de Informática Administrativa, UNAH  
+San Pedro Sula, Honduras
